@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-01T21:07:09Z",
+ "built_at": "2026-12-15T03:30:35Z",
  "mode": "full",
  "backtest": {
   "n": 379,
@@ -10,19 +10,19 @@
   "dd": 200.0
  },
  "forward": {
-  "n": 53,
-  "resolved": 53,
-  "hit": 9.433962264150944,
-  "snap_city_days": 55651
+  "n": 76,
+  "resolved": 76,
+  "hit": 13.157894736842104,
+  "snap_city_days": 66751
  },
  "spread": {
   "n": 90,
   "bins": 90,
-  "measured_at": "2026-12-01T03:20:39.514882Z",
-  "ask_last": 0.013999999999999999,
-  "last_bid": 0.012999999999999998,
-  "spread": 0.027,
-  "settled": 11
+  "measured_at": "2026-12-07T03:20:39.739349Z",
+  "ask_last": 0.015,
+  "last_bid": 0.017,
+  "spread": 0.033,
+  "settled": 6
  },
  "gates": [
   {
@@ -35,13 +35,13 @@
    "n": 2,
    "title": "หลักฐาน bid/ask จริง",
    "status": "progress",
-   "value": "วัดได้ 90 bins (ask−last median 0.0140)"
+   "value": "วัดได้ 90 bins (ask−last median 0.0150)"
   },
   {
    "n": 3,
    "title": "forward-test จริง ≥ 50 ไม้ · ชนะ ≥ 85%",
    "status": "progress",
-   "value": "53/50 ไม้ settled · ชนะ 9.4%"
+   "value": "76/50 ไม้ settled · ชนะ 13.2%"
   },
   {
    "n": 4,
