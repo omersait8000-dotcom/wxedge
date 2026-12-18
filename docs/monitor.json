@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-16T20:56:48Z",
+ "built_at": "2026-12-18T03:30:20Z",
  "mode": "full",
  "backtest": {
   "n": 379,
@@ -10,10 +10,10 @@
   "dd": 200.0
  },
  "forward": {
-  "n": 76,
-  "resolved": 76,
-  "hit": 13.157894736842104,
-  "snap_city_days": 68175
+  "n": 80,
+  "resolved": 80,
+  "hit": 12.5,
+  "snap_city_days": 69571
  },
  "spread": {
   "n": 90,
@@ -41,7 +41,7 @@
    "n": 3,
    "title": "forward-test จริง ≥ 50 ไม้ · ชนะ ≥ 85%",
    "status": "progress",
-   "value": "76/50 ไม้ settled · ชนะ 13.2%"
+   "value": "80/50 ไม้ settled · ชนะ 12.5%"
   },
   {
    "n": 4,
