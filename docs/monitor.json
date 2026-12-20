@@ -1,5 +1,5 @@
 {
- "built_at": "2026-12-20T21:56:57Z",
+ "built_at": "2026-12-20T22:02:14Z",
  "mode": "full",
  "backtest": {
   "n": 379,
@@ -13,7 +13,7 @@
   "n": 80,
   "resolved": 80,
   "hit": 12.5,
-  "snap_city_days": 72922
+  "snap_city_days": 72935
  },
  "spread": {
   "n": 90,
